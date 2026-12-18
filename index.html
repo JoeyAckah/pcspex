@@ -192,5 +192,48 @@ var CONFIG = {
   document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
 })();
 </script>
+  <!-- PCSpeX free-pilot block. Paste it anywhere in the page (for example right under the hero). It is self-contained: its own styles, no scripts.
+     CHANGE the two links marked CHANGE. Delete the "premium" list item if the pilot does not include premium features. -->
+<section id="pilot" class="pcx-pilot" aria-labelledby="pcx-pilot-title">
+  <style>
+    .pcx-pilot{--pcx-bg:#f1f5ff;--pcx-card:#ffffff;--pcx-text:#14213d;--pcx-mute:#51607a;--pcx-line:#d8e1f5;--pcx-blue:#2563eb;--pcx-green:#16a34a;
+      max-width:1000px;margin:28px auto;padding:26px 22px;border:1px solid var(--pcx-line);border-radius:18px;background:var(--pcx-bg);color:var(--pcx-text);
+      font:16px/1.55 system-ui,"Segoe UI",Roboto,sans-serif}
+    @media (prefers-color-scheme:dark){.pcx-pilot{--pcx-bg:#17203a;--pcx-card:#1f2a4a;--pcx-text:#e9eefc;--pcx-mute:#a9b6d6;--pcx-line:#2e3c63}}
+    .pcx-pilot h2{margin:0 0 6px;font-size:28px;line-height:1.2}
+    .pcx-pilot .pcx-badge{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;background:var(--pcx-green);color:#fff;font-weight:700;font-size:13px;letter-spacing:.03em}
+    .pcx-pilot p{margin:0 0 14px;color:var(--pcx-mute)}
+    .pcx-pilot .pcx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0}
+    .pcx-pilot .pcx-card{background:var(--pcx-card);border:1px solid var(--pcx-line);border-radius:14px;padding:16px 18px}
+    .pcx-pilot h3{margin:0 0 8px;font-size:18px}
+    .pcx-pilot ul{margin:0;padding-left:20px}.pcx-pilot li{margin:5px 0}
+    .pcx-pilot .pcx-cta{display:inline-block;margin-top:6px;padding:13px 24px;border-radius:12px;background:var(--pcx-blue);color:#fff;font-weight:700;text-decoration:none}
+    .pcx-pilot .pcx-cta:hover{filter:brightness(1.1)}
+    .pcx-pilot .pcx-small{margin:12px 0 0;font-size:13px;color:var(--pcx-mute)}
+  </style>
+  <span class="pcx-badge">FREE FOR ONE MONTH</span>
+  <h2 id="pcx-pilot-title">Try PCSpeX free for one month</h2>
+  <p>We are opening PCSpeX to a small group of dealers. Use it on your real stock for 30 days at no cost, and tell us what works and what is missing.</p>
+  <div class="pcx-grid">
+    <div class="pcx-card"><h3>What you get</h3><ul>
+      <li>The full app on your own USB stick, for 30 days from the day you activate your key</li>
+      <li>Your own dealer dashboard: your laptops, scans and USB sticks in one place</li>
+      <li>Help by WhatsApp or phone while you test</li>
+      <li>Premium features: your logo on reports and labels, a shared Drive folder for your PDFs, and model research</li><!-- delete this line if the pilot is basic only -->
+    </ul></div>
+    <div class="pcx-card"><h3>What we ask in return</h3><ul>
+      <li>Use it on real laptops during the month</li>
+      <li>Tell us what is slow, wrong or missing (a short check-in around day 15 and day 30)</li>
+      <li>Let us use anonymous numbers from the pilot (laptops scanned, features used) to decide how PCSpeX should be priced</li>
+    </ul></div>
+    <div class="pcx-card"><h3>After the month</h3><ul>
+      <li>Nothing is charged automatically</li>
+      <li>Before your key ends we send you the plan options and prices</li>
+      <li>Your scans, reports and dashboard stay available</li>
+    </ul></div>
+  </div>
+  <a class="pcx-cta" href="#contact">Request your free license key</a><!-- CHANGE: put your Google Form or WhatsApp link in href -->
+  <p class="pcx-small">Pilot places are limited. PCSpeX uploads a summary of each scan to your dashboard (serial number, model, specs, battery, status), the customer-safe report, and the name and size of the USB stick used. It does not upload photos, user names or personal files.</p>
+</section>
 </body>
 </html>
