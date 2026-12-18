@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Download PCSpeX – laptop inspection for dealers</title>
-<meta name="description" content="Download PCSpeX, the laptop testing and grading tool for resellers and dealers.">
+<meta name="description" content="Download PCSpeX — Windows laptop inspection, grading, Marketable Specs, QR labels and reports for dealers and refurbishers.">
 <link rel="icon" id="fav" href="data:,">
 <style>
 :root{--bg:#f5f8ff;--card:#fff;--text:#0e1b3d;--muted:#5a6788;--line:#dde5f5;--blue:#1d6fe8;--blue2:#1456bd;--navy:#0f2a6b;--orange:#f59e0b;--soft:#eaf1ff;color-scheme:light}
@@ -76,11 +76,10 @@ footer a{color:var(--blue)}
 <div class="hero">
   <div>
     <h1>Test and grade laptops in minutes.</h1>
-    <p class="lead">PCSpeX checks the hardware, runs the guided tests and gives every laptop a clear grade, a printable label and a customer report. Built for resellers and dealers.</p>
+    <p class="lead">PCSpeX is a Windows laptop inspection tool for dealers and refurbishers. It runs automated diagnostics and guided hardware tests, grades condition, and produces Marketable Specs, HTML/PDF reports and a printable QR label.</p>
     <a class="btn" id="dl" href="#" rel="noopener">⬇ Download PCSpeX for Windows</a>
     <p class="meta">Version <b id="ver"></b> · <span id="size"></span>Windows 10 / 11 · Updated <b id="upd"></b></p>
-    <p class="meta"><a id="alt" href="#" rel="noopener" target="_blank">Download not starting? Open it in Google Drive</a></p>
-  </div>
+      </div>
   <div class="shot"><img id="hero-shot" width="1280" height="672" alt="PCSpeX results screen showing an A grade, the laptop summary and report buttons"></div>
 </div>
 
@@ -102,24 +101,25 @@ footer a{color:var(--blue)}
   <p class="sub">PCSpeX runs from a USB stick. No installation needed.</p>
   <div class="grid" style="grid-template-columns:repeat(2,1fr)">
     <div class="card"><div class="num">1</div><h3>Download</h3><p>Click the download button above and save the file to your computer.</p></div>
-    <div class="card"><div class="num">2</div><h3>Copy to a USB stick</h3><p>Unzip it (if it is a .zip) and copy everything to a USB stick. Keep the files together in one folder.</p></div>
+    <div class="card"><div class="num">2</div><h3>Copy to a USB stick</h3><p>Unzip it (if it is a .zip) and copy everything to a USB stick. Keep the files together in one folder so the license stays next to the program.</p></div>
     <div class="card"><div class="num">3</div><h3>Add your license key</h3><p>Start PCSpeX, open <b>Settings › License</b> and paste the key we sent you. Connect to the internet once so it can activate.</p></div>
-    <div class="card"><div class="num">4</div><h3>Scan a laptop</h3><p>Plug the stick into the laptop, start PCSpeX, say <b>Yes</b> to administrator rights and press <b>New scan</b>.</p></div>
+    <div class="card"><div class="num">4</div><h3>Scan a laptop</h3><p>Plug the stick into the laptop, start PCSpeX, say <b>Yes</b> to administrator rights (needed for Secure Boot, BitLocker, drive health and speed tests) and press <b>Scan this laptop</b> or <b>Full scan</b>.</p></div>
   </div>
 </section>
 
 <section id="features">
   <h2>What you get</h2>
-  <p class="sub">Everything a dealer needs to check a used laptop before it is sold.</p>
+  <p class="sub">Automated diagnostics, guided physical tests, grading, reports and inventory — in one app.</p>
   <ul class="feat">
-    <li>Processor, memory, storage and battery health</li>
-    <li>Guided tests: keyboard, touchscreen, ports, display and Wi-Fi</li>
-    <li>SMART drive health check and speed test</li>
-    <li>Windows 11 readiness and Secure Boot check</li>
-    <li>Clear grade with a short list of issues to deal with</li>
-    <li>HTML and PDF reports to share with customers</li>
-    <li>Printable QR labels and a built-in inventory</li>
-    <li>Works offline after the first activation</li>
+    <li>Processor, RAM, storage and battery health</li>
+    <li>Guided tests: screen, keyboard, touchpad, sound, camera, ports, charging, body and photos</li>
+    <li>Automated tests: CPU stress &amp; thermal, RAM, drive speed and SMART self-test</li>
+    <li>Battery discharge test (runs in the background)</li>
+    <li>Windows 11 readiness, Secure Boot, BitLocker, TPM and BIOS password checks</li>
+    <li>Clear grade with issues to deal with, plus dealer confirm or override</li>
+    <li>HTML and PDF customer reports with Marketable Specs for listings</li>
+    <li>Printable QR labels, built-in inventory and online dashboard sync</li>
+    <li>Runs from a USB stick — works offline after the first license activation</li>
   </ul>
 </section>
 
@@ -128,7 +128,7 @@ footer a{color:var(--blue)}
   <p class="sub">Quick answers to the most common questions.</p>
   <details><summary>Windows says “Windows protected your PC”</summary><p>This can appear for programs from smaller publishers. Click <b>More info</b>, then <b>Run anyway</b>. Only do this for a file you downloaded from this page.</p></details>
   <details><summary>Google Drive shows “can’t scan this file for viruses”</summary><p>That is normal for larger files. Click <b>Download anyway</b> and the download will start.</p></details>
-  <details><summary>Why does PCSpeX ask for administrator rights?</summary><p>Secure Boot, BitLocker, drive health, the speed tests and the SMART self-test need them. Choose <b>Yes</b> when Windows asks.</p></details>
+  <details><summary>Why does PCSpeX ask for administrator rights?</summary><p>Secure Boot, BitLocker, drive health, the drive speed test and the SMART self-test need them. Choose <b>Yes</b> when Windows asks, or restart PCSpeX as administrator from the Home screen.</p></details>
   <details><summary>Do I need internet to scan?</summary><p>Only once, to activate your license. After that PCSpeX works offline until the license end date.</p></details>
   <details><summary>I don’t have a license key yet</summary><p>You can still open PCSpeX in demo mode. <a href="#contact">Contact us</a> to receive your key.</p></details>
 </section>
@@ -151,24 +151,34 @@ footer a{color:var(--blue)}
 <script>
 // ===== EDIT THESE =====
 var CONFIG = {
-  DRIVE_FILE_ID: "PASTE_YOUR_GOOGLE_DRIVE_FILE_ID_HERE",   // the long ID in your Drive share link
-  VERSION: "2.0.0",
+  DOWNLOAD_URL: "https://drive.google.com/uc?export=download&id=1SqU8X6RwQOhMf_P8b8utviNjW7Vb0Yds",
+  DRIVE_FILE_ID: "1SqU8X6RwQOhMf_P8b8utviNjW7Vb0Yds",   // backup: used only if DOWNLOAD_URL is empty
+  VERSION: "1.0.0",
   FILE_SIZE: "",                                           // e.g. "85 MB" (optional)
-  UPDATED: "November 2026",
+  UPDATED: "December 2026",
   CONTACT_EMAIL: "pcpspexgh@gmail.com",
   CONTACT_PHONE: "+233 55 789 4696",                       // shown on the page and used for the call button
   CONTACT_WHATSAPP: "233557894696"                         // digits only, with country code
 };
 // ======================
 (function(){
-  var id = CONFIG.DRIVE_FILE_ID, ready = id && id.indexOf("PASTE_") !== 0;
-  var dl = document.getElementById("dl"), alt = document.getElementById("alt");
-  var direct = "https://drive.google.com/uc?export=download&id=" + encodeURIComponent(id);
-  var view = "https://drive.google.com/file/d/" + encodeURIComponent(id) + "/view?usp=sharing";
-  dl.href = ready ? direct : "#"; alt.href = ready ? view : "#";
-  if (!ready) {
-    dl.addEventListener("click", function(e){ e.preventDefault(); alert("The download link has not been set yet. Add your Google Drive file ID in index.html."); });
+  var id = CONFIG.DRIVE_FILE_ID;
+  var url = (CONFIG.DOWNLOAD_URL || "").trim();
+  if (!url && id && id.indexOf("PASTE_") !== 0) {
+    url = "https://drive.google.com/uc?export=download&id=" + encodeURIComponent(id);
   }
+  var ready = !!url;
+  var dl = document.getElementById("dl");
+  dl.href = "#";
+  dl.addEventListener("click", function(e){
+    e.preventDefault();
+    alert("After the download finishes, contact PCSpeX for your licence key.\n\nEmail: " + (CONFIG.CONTACT_EMAIL || "pcspexgh@gmail.com") + "\nPhone / WhatsApp: " + (CONFIG.CONTACT_PHONE || "+233 55 789 4696"));
+    if (!ready) {
+      alert("The download link has not been set yet. Paste your link in CONFIG.DOWNLOAD_URL (or add a Google Drive file ID) in index.html.");
+      return;
+    }
+    window.location.href = url;
+  });
   document.getElementById("hero-shot").src = document.getElementById("g-results").src;
   document.getElementById("fav").href = document.getElementById("logo").src;
   document.getElementById("ver").textContent = CONFIG.VERSION;
@@ -192,48 +202,5 @@ var CONFIG = {
   document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
 })();
 </script>
-  <!-- PCSpeX free-pilot block. Paste it anywhere in the page (for example right under the hero). It is self-contained: its own styles, no scripts.
-     CHANGE the two links marked CHANGE. Delete the "premium" list item if the pilot does not include premium features. -->
-<section id="pilot" class="pcx-pilot" aria-labelledby="pcx-pilot-title">
-  <style>
-    .pcx-pilot{--pcx-bg:#f1f5ff;--pcx-card:#ffffff;--pcx-text:#14213d;--pcx-mute:#51607a;--pcx-line:#d8e1f5;--pcx-blue:#2563eb;--pcx-green:#16a34a;
-      max-width:1000px;margin:28px auto;padding:26px 22px;border:1px solid var(--pcx-line);border-radius:18px;background:var(--pcx-bg);color:var(--pcx-text);
-      font:16px/1.55 system-ui,"Segoe UI",Roboto,sans-serif}
-    @media (prefers-color-scheme:dark){.pcx-pilot{--pcx-bg:#17203a;--pcx-card:#1f2a4a;--pcx-text:#e9eefc;--pcx-mute:#a9b6d6;--pcx-line:#2e3c63}}
-    .pcx-pilot h2{margin:0 0 6px;font-size:28px;line-height:1.2}
-    .pcx-pilot .pcx-badge{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;background:var(--pcx-green);color:#fff;font-weight:700;font-size:13px;letter-spacing:.03em}
-    .pcx-pilot p{margin:0 0 14px;color:var(--pcx-mute)}
-    .pcx-pilot .pcx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0}
-    .pcx-pilot .pcx-card{background:var(--pcx-card);border:1px solid var(--pcx-line);border-radius:14px;padding:16px 18px}
-    .pcx-pilot h3{margin:0 0 8px;font-size:18px}
-    .pcx-pilot ul{margin:0;padding-left:20px}.pcx-pilot li{margin:5px 0}
-    .pcx-pilot .pcx-cta{display:inline-block;margin-top:6px;padding:13px 24px;border-radius:12px;background:var(--pcx-blue);color:#fff;font-weight:700;text-decoration:none}
-    .pcx-pilot .pcx-cta:hover{filter:brightness(1.1)}
-    .pcx-pilot .pcx-small{margin:12px 0 0;font-size:13px;color:var(--pcx-mute)}
-  </style>
-  <span class="pcx-badge">FREE FOR ONE MONTH</span>
-  <h2 id="pcx-pilot-title">Try PCSpeX free for one month</h2>
-  <p>We are opening PCSpeX to a small group of dealers. Use it on your real stock for 30 days at no cost, and tell us what works and what is missing.</p>
-  <div class="pcx-grid">
-    <div class="pcx-card"><h3>What you get</h3><ul>
-      <li>The full app on your own USB stick, for 30 days from the day you activate your key</li>
-      <li>Your own dealer dashboard: your laptops, scans and USB sticks in one place</li>
-      <li>Help by WhatsApp or phone while you test</li>
-      <li>Premium features: your logo on reports and labels, a shared Drive folder for your PDFs, and model research</li><!-- delete this line if the pilot is basic only -->
-    </ul></div>
-    <div class="pcx-card"><h3>What we ask in return</h3><ul>
-      <li>Use it on real laptops during the month</li>
-      <li>Tell us what is slow, wrong or missing (a short check-in around day 15 and day 30)</li>
-      <li>Let us use anonymous numbers from the pilot (laptops scanned, features used) to decide how PCSpeX should be priced</li>
-    </ul></div>
-    <div class="pcx-card"><h3>After the month</h3><ul>
-      <li>Nothing is charged automatically</li>
-      <li>Before your key ends we send you the plan options and prices</li>
-      <li>Your scans, reports and dashboard stay available</li>
-    </ul></div>
-  </div>
-  <a class="pcx-cta" href="#contact">Request your free license key</a><!-- CHANGE: put your Google Form or WhatsApp link in href -->
-  <p class="pcx-small">Pilot places are limited. PCSpeX uploads a summary of each scan to your dashboard (serial number, model, specs, battery, status), the customer-safe report, and the name and size of the USB stick used. It does not upload photos, user names or personal files.</p>
-</section>
 </body>
 </html>
