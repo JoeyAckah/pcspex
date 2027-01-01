@@ -2,6 +2,44 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+// =====================================================================
+//  EDIT THESE: prices, links, version and contacts. Change the text
+//  between the quotes, save, and upload this file again.
+// =====================================================================
+var CONFIG = {
+  // PRICES
+  CURRENCY: "GH₵",
+  PRICE_ONE_TIME: "10",          // one-time check, per PC
+  PRICE_DEALER_PC: "20",         // dealer, per PC
+  PRICE_DEALER_MONTHLY: "400",   // dealer, per month
+  DEALER_MIN_PCS: "5",           // smallest number of PCs on the per-PC plan
+  MONTHLY_WORTH_ABOVE: "20",     // monthly plan is better value above this many laptops a month
+
+  // Download link of each version. Paste into "url" either of these:
+  //   Google Drive:   the "Share" link, e.g. https://drive.google.com/file/d/FILE_ID/view?usp=sharing
+  //                   (set sharing to "Anyone with the link")
+  //   GitHub release: the file link, e.g. https://github.com/USER/REPO/releases/download/v1.0.0/PCSpeX.zip
+  //                   or, for the newest release, .../releases/latest/download/PCSpeX.zip
+  // A Google Drive file ID in "id" also works.
+  // If a version is left empty, DOWNLOAD_URL below is used instead.
+  DOWNLOADS: {
+    demo:       { url: "https://drive.google.com/uc?export=download&id=1eStdS1KHKE0wSjK3HOysnmQysb-HvIHa", id: "" },   // free demo
+    individual: { url: "https://drive.google.com/uc?export=download&id=1OGCsBUsuNQyBnqJp7XvUOAGd-nmiOegT", id: "" },   // one-time check (buyers and individuals)
+    dealer:     { url: "https://drive.google.com/uc?export=download&id=1B_xDHjw3MfbGF6Dxs8e8RUvuC7JFM4xb", id: "" }    // dealer per PC and dealer monthly
+  },
+  DOWNLOAD_URL: "https://drive.google.com/uc?export=download&id=1SqU8X6RwQOhMf_P8b8utviNjW7Vb0Yds",   // used for any version left empty above
+  // Video tutorials: add one line per video, for example  { title: "Your first scan", url: "https://youtu.be/..." }
+  VIDEOS: [],
+  VERSION: "1.0.0",
+  FILE_SIZE: "",                                           // e.g. "85 MB" (optional)
+  UPDATED: "December 2026",
+  CONTACT_EMAIL: "pcspexgh@gmail.com",
+  CONTACT_PHONE: "+233 55 789 4696",                       // shown on the page and used for the call button
+  CONTACT_WHATSAPP: "233557894696"                         // digits only, with country code
+};
+// ======================
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PCSpeX - Home</title>
 <meta name="description" content="PCSpeX checks a Windows laptop in minutes and shows its real specs, health and condition. For dealers, and for anyone who has bought a laptop.">
@@ -202,7 +240,7 @@ footer a{color:#fff}
       <div class="eyebrow">For buyers</div>
       <h2>Bought a laptop? Confirm its specs and hardware.</h2>
       <p class="sub" style="margin-bottom:14px">You do not need to be a dealer. Run PCSpeX once on your laptop and get a clear report of its real specs, battery and condition, so you can confirm what the seller told you.</p>
-      <p style="margin:0 0 18px;color:var(--muted)">One check for one laptop: <b style="color:var(--navy)">GH₵10</b>. Try the demo first, free.</p>
+      <p style="margin:0 0 18px;color:var(--muted)">One check for one laptop: <b style="color:var(--navy)"><span data-v="CURRENCY">GH₵</span><span data-v="PRICE_ONE_TIME">10</span></b>. Try the demo first, free.</p>
       <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap">
         <a class="btn orange" href="#" data-dl="individual">⬇ Download PCSpeX</a>
         <a class="btn ghost" href="#contact">Get my one-time code</a>
@@ -210,7 +248,7 @@ footer a{color:#fff}
     </div>
     <div class="steps">
       <div class="card"><div class="num">1</div><div><h3>Download PCSpeX</h3><p>Download it straight onto the laptop you want to check. No USB stick needed.</p></div></div>
-      <div class="card"><div class="num">2</div><div><h3>Get your one-time code</h3><p>Contact us and pay GH₵10 for the laptop. We send you a code for one laptop.</p></div></div>
+      <div class="card"><div class="num">2</div><div><h3>Get your one-time code</h3><p>Contact us and pay <span data-v="CURRENCY">GH₵</span><span data-v="PRICE_ONE_TIME">10</span> for the laptop. We send you a code for one laptop.</p></div></div>
       <div class="card"><div class="num">3</div><div><h3>Scan and read the report</h3><p>Follow the on-screen steps. You get a grade, the real specs and a report you can keep or show the seller.</p></div></div>
     </div>
   </div>
@@ -247,7 +285,7 @@ footer a{color:#fff}
       <div class="card plan">
         <h3>One-time check</h3>
         <p class="who">For individuals and buyers</p>
-        <div class="price">GH₵10 <small>per PC</small></div>
+        <div class="price"><span data-v="CURRENCY">GH₵</span><span data-v="PRICE_ONE_TIME">10</span> <small>per PC</small></div>
         <ul>
           <li>Confirm the specs of a laptop you bought</li>
           <li>Guided tests, grade and report</li>
@@ -259,8 +297,8 @@ footer a{color:#fff}
       </div>
       <div class="card plan">
         <h3>Dealer, per PC</h3>
-        <p class="who">Pay as you scan. Minimum 5 computers.</p>
-        <div class="price">GH₵20 <small>per PC</small></div>
+        <p class="who">Pay as you scan. Minimum <span data-v="DEALER_MIN_PCS">5</span> computers.</p>
+        <div class="price"><span data-v="CURRENCY">GH₵</span><span data-v="PRICE_DEALER_PC">20</span> <small>per PC</small></div>
         <ul>
           <li>Scan, guided tests and automatic grade</li>
           <li>Web and PDF reports</li>
@@ -278,8 +316,8 @@ footer a{color:#fff}
       <div class="card plan hot">
         <span class="tag">Best for busy dealers</span>
         <h3>Dealer, monthly</h3>
-        <p class="who">Best value above 20 laptops a month</p>
-        <div class="price">GH₵400 <small>per month</small></div>
+        <p class="who">Best value above <span data-v="MONTHLY_WORTH_ABOVE">20</span> laptops a month</p>
+        <div class="price"><span data-v="CURRENCY">GH₵</span><span data-v="PRICE_DEALER_MONTHLY">400</span> <small>per month</small></div>
         <ul>
           <li>Scan, guided tests and automatic grade</li>
           <li>Web and PDF reports</li>
@@ -359,8 +397,8 @@ footer a{color:#fff}
     <details><summary>Google Drive shows “can’t scan this file for viruses”</summary><p>That is normal for larger files. Click <b>Download anyway</b> and the download will start.</p></details>
     <details><summary>Why does PCSpeX ask for administrator rights?</summary><p>Some checks, such as drive health and security status, need them. Choose <b>Yes</b> when Windows asks.</p></details>
     <details><summary>Do I need internet?</summary><p>Only once, to activate your key or code. After that PCSpeX works offline, and uploads your scans the next time you are online.</p></details>
-    <details><summary>I bought one laptop. Do I need a dealer plan?</summary><p>No. The <b>One-time check</b> is GH₵10 for one laptop. We send you a code, you scan the laptop and read the report. There is no subscription.</p></details>
-    <details><summary>Which dealer plan should I choose?</summary><p>Both dealer plans have the same features. Per PC is GH₵20 per computer with a minimum of 5. The monthly plan is GH₵400 and is better value if you scan more than 20 laptops a month.</p></details>
+    <details><summary>I bought one laptop. Do I need a dealer plan?</summary><p>No. The <b>One-time check</b> is <span data-v="CURRENCY">GH₵</span><span data-v="PRICE_ONE_TIME">10</span> for one laptop. We send you a code, you scan the laptop and read the report. There is no subscription.</p></details>
+    <details><summary>Which dealer plan should I choose?</summary><p>Both dealer plans have the same features. Per PC is <span data-v="CURRENCY">GH₵</span><span data-v="PRICE_DEALER_PC">20</span> per computer with a minimum of <span data-v="DEALER_MIN_PCS">5</span>. The monthly plan is <span data-v="CURRENCY">GH₵</span><span data-v="PRICE_DEALER_MONTHLY">400</span> and is better value if you scan more than <span data-v="MONTHLY_WORTH_ABOVE">20</span> laptops a month.</p></details>
     <details><summary>What data is uploaded?</summary><p>Only a summary: date, serial number, model, grade and the main specs, plus the buyer-safe report. No photos, user names or personal files.</p></details>
     <details><summary>I don’t have a key yet</summary><p>You can still open PCSpeX in demo mode and look around. <a href="#contact">Contact us</a> to receive your dealer key, a one-time code or a short trial key.</p></details>
   </div>
@@ -384,31 +422,9 @@ footer a{color:#fff}
 <footer><div class="wrap"><div id="fcontact"></div>© <span id="yr"></span> PCSpeX. All rights reserved.</div></footer>
 
 <script>
-// ===== EDIT THESE =====
-var CONFIG = {
-  // Download link of each version. Paste into "url" either of these:
-  //   Google Drive:   the "Share" link, e.g. https://drive.google.com/file/d/FILE_ID/view?usp=sharing
-  //                   (set sharing to "Anyone with the link")
-  //   GitHub release: the file link, e.g. https://github.com/USER/REPO/releases/download/v1.0.0/PCSpeX.zip
-  //                   or, for the newest release, .../releases/latest/download/PCSpeX.zip
-  // A Google Drive file ID in "id" also works.
-  // If a version is left empty, DOWNLOAD_URL below is used instead.
-  DOWNLOADS: {
-    demo:       { url: "https://github.com/JoeyAckah/pcspex/releases/download/axillary/PCSpeX_demo_setup.zip", id: "" },   // free demo
-    individual: { url: "https://github.com/user-attachments/files/37073344/PCSpeX_user_setup.zip", id: "" },   // one-time check (buyers and individuals)
-    dealer:     { url: "https://github.com/JoeyAckah/pcspex/releases/download/axillary/PCSpeX_dealer_setup.zip", id: "" }    // dealer per PC and dealer monthly
-  },
-  DOWNLOAD_URL: "https://drive.google.com/uc?export=download&id=1SqU8X6RwQOhMf_P8b8utviNjW7Vb0Yds",   // used for any version left empty above
-  // Video tutorials: add one line per video, for example  { title: "Your first scan", url: "https://youtu.be/..." }
-  VIDEOS: [],
-  VERSION: "1.0.0",
-  FILE_SIZE: "",                                           // e.g. "85 MB" (optional)
-  UPDATED: "December 2026",
-  CONTACT_EMAIL: "pcspexgh@gmail.com",
-  CONTACT_PHONE: "+233 55 789 4696",                       // shown on the page and used for the call button
-  CONTACT_WHATSAPP: "233557894696"                         // digits only, with country code
-};
-// ======================
+document.querySelectorAll("[data-v]").forEach(function(el){
+  el.textContent = CONFIG[el.getAttribute("data-v")];
+});
 (function(){
   // Turns a Google Drive share link into a direct download link. GitHub and other links are left as they are.
   function direct(u){
